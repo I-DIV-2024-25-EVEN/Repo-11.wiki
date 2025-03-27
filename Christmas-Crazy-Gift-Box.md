@@ -1,0 +1,2 @@
+# Introduction
+In the spirit of innovation and festive cheer, Team 11 proudly were given the need statement 'Giftronics'—a creative fusion of technology and gifting. As a team we decided to craft a unique Christmas-themed gift that embodies the warmth and joy of the holiday season. Our goal is to design a gift that can be shared with anyone, making celebrations more interactive, memorable, and heartfelt. With a blend of technology and tradition, we aim to redefine the way gifts are exchanged, ensuring that the holiday spirit reaches everyone in a special way.
